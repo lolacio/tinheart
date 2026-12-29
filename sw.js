@@ -1,4 +1,4 @@
-const CACHE = 'tinheart-161cd68ee8';
+const CACHE = 'tinheart-56d338673b';
 const FILES = ["./","./index.html","./manifest.webmanifest","./icon-180.png","./icon-512.png"];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE)
   .then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
